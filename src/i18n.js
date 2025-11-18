@@ -7,9 +7,11 @@ const resources = {
       nav: { home: "Home", projects: "Projects", contact: "Contact" },
       landing: {
         hello: "Hello, I'm",
-        role: "Entry-Level Frontend / Web Developer",
+        role: "IT Specialist | Web Development | Systems & Automation"
+
+,
         // 💡 pakeistas sakinys
-        oneLiner: "I'm inspired by creating beautiful, clear designs where technology meets creativity.",
+        oneLiner: "I am an Information Technology student with hands-on experience in web development, databases, and system automation, passionate about building efficient and reliable IT solutions.",
         viewProjects: "View Projects",
         contactMe: "Contact Me",
         // 💡 pridėtas CV mygtukas
@@ -32,9 +34,9 @@ const resources = {
       nav: { home: "Pradžia", projects: "Projektai", contact: "Kontaktai" },
       landing: {
         hello: "Sveiki, aš",
-        role: "Pradedančioji Frontend / Web programuotoja",
+        role: "Pradedančioji IT specialistė | Web kūrimas | Sistemos ir automatizavimas",
         // 💡 pakeistas sakinys
-        oneLiner: "Mane įkvepia kurti gražius ir aiškius dizainus, kuriuose technologijos susitinka su kūrybiškumu.",
+        oneLiner: "Esu IT studentė, turinti praktikos web kūrime, duomenų bazių valdyme ir sistemų automatizavimo srityse,  siekianti spręsti IT problemas ir kurti. ",
         viewProjects: "Peržiūrėti projektus",
         contactMe: "Susisiekti",
         // 💡 pridėtas CV mygtukas
